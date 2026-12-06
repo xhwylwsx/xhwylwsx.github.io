@@ -3,6 +3,8 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
+- Caixia Xu, Jinhong You,**Shouxia Wang**\*.(2026). HDF-SBS: A Seeded Segmentation Architecture for High-Dimensional Functional Change-Point Analysis. *Journal of Computational and Graphical Statistics*, accepted online.
+- **Shouxia Wang**, Xiangyu Zheng, Song Xi Chen.(2026).Dynamic Synthetic Control Method for Semiparametric Time-varying Models. *Science China Mathematics*, accepted online.
 - **Shouxia Wang**, Jiguo Cao, Hua Liu,  Jicai Liu\*, Jinhong You\*.(2026). [Two Sample Testing for High-Dimensional Functional Data: A Multi-Resolution Projection Method](doi:10.5705/ss.202025.0356). *Statistica Sinica*, accepted online.
 - Meiling Zeng, Jinhong You, Jicai Liu\*, **Shouxia Wang**\*. On Testing Conditional Mean Independence for Manifold-Valued Data. ICML 2026.
 - **Shouxia Wang**, Hua Liu,  Jinhong You, Tao Huang. (2026). [Functional Semiparametric Modeling For Nonstationary and Periodic Time Series Data](https://www.sciencedirect.com/science/article/abs/pii/S0304407625002027). *Journal of Econometrics*, 253:106149.
