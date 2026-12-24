@@ -3,7 +3,7 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
-- Song Xi Chen, Hao-xuan Sun, **Shouxia Wang**. (2026). High Dimensional Ensemble Kalman Filter. *Bernoulli*, accepted. (Alphabetical Order)
+- Song Xi Chen, Hao-Xuan Sun, **Shouxia Wang**. (2026). High Dimensional Ensemble Kalman Filter. *Bernoulli*, accepted. (Alphabetical Order)
 - Caixia Xu, Jinhong You, **Shouxia Wang**\*. (2026). HDF-SBS: A Seeded Segmentation Architecture for High-Dimensional Functional Change-Point Analysis. *Journal of Computational and Graphical Statistics*, accepted online.
 - **Shouxia Wang**, Xiangyu Zheng, Song Xi Chen. (2026). Dynamic Synthetic Control Method for Semiparametric Time-varying Models. *Science China Mathematics*, accepted online.
 - **Shouxia Wang**, Jiguo Cao, Hua Liu,  Jicai Liu\*, Jinhong You\*. (2026). [Two Sample Testing for High-Dimensional Functional Data: A Multi-Resolution Projection Method](doi:10.5705/ss.202025.0356). *Statistica Sinica*, accepted online.
